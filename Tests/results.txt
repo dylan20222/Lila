@@ -1,0 +1,38 @@
+factor 1 impulse peak latency 24 samples; DC 0.25
+factor 2 impulse peak latency 24 samples; DC 0.25
+factor 4 impulse peak latency 24 samples; DC 0.25
+factor 8 impulse peak latency 24 samples; DC 0.25
+factor 16 impulse peak latency 24 samples; DC 0.25
+stress 44100Hz 1x guard peak -1.8 dBFS
+stress 44100Hz 2x guard peak -1.8 dBFS
+stress 44100Hz 4x guard peak -1.8 dBFS
+stress 44100Hz 8x guard peak -1.8 dBFS
+stress 44100Hz 16x guard peak -1.8 dBFS
+stress 48000Hz 1x guard peak -1.8 dBFS
+stress 48000Hz 2x guard peak -1.8 dBFS
+stress 48000Hz 4x guard peak -1.8 dBFS
+stress 48000Hz 8x guard peak -1.8 dBFS
+stress 48000Hz 16x guard peak -1.8 dBFS
+stress 96000Hz 1x guard peak -1.8 dBFS
+stress 96000Hz 2x guard peak -1.8 dBFS
+stress 96000Hz 4x guard peak -1.8 dBFS
+stress 96000Hz 8x guard peak -1.8 dBFS
+stress 96000Hz 16x guard peak -1.8 dBFS
+stress 192000Hz 1x guard peak -1.8 dBFS
+stress 192000Hz 2x guard peak -1.8 dBFS
+stress 192000Hz 4x guard peak -1.8 dBFS
+stress 192000Hz 8x guard peak -1.8 dBFS
+stress 192000Hz 16x guard peak -1.8 dBFS
+All curve bounds, monotonicity, symmetry, fixed latency, DC, and stress tests passed.
+1x alias components (13k+1k, dBFS RSS): -23.33
+2x alias components (13k+1k, dBFS RSS): -55.9193
+4x alias components (13k+1k, dBFS RSS): -64.1165
+8x alias components (13k+1k, dBFS RSS): -65.6881
+16x alias components (13k+1k, dBFS RSS): -94.9221
+1x native core processed 1s stereo in 18.4848 ms (checksum 34769.8)
+2x native core processed 1s stereo in 26.9487 ms (checksum 34764.2)
+4x native core processed 1s stereo in 31.8029 ms (checksum 34763.9)
+8x native core processed 1s stereo in 50.2141 ms (checksum 34764)
+16x native core processed 1s stereo in 79.4314 ms (checksum 34764)
+AddressSanitizer + UndefinedBehaviorSanitizer: passed with leak detection disabled (container restriction).
+Release-mode assertions enabled and passed.
